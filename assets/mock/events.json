@@ -1,0 +1,172 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "title": "مهرجان صيف الباحة",
+      "titleEn": "Al Baha Summer Festival",
+      "description": "مهرجان سنوي يحتفي بثقافة وتراث منطقة الباحة، يتضمن فعاليات ثقافية وفنية وترفيهية للعائلات.",
+      "descriptionEn": "An annual festival celebrating the culture and heritage of Al Baha region, featuring cultural, artistic and entertainment activities for families.",
+      "startDate": "2025-07-01T00:00:00Z",
+      "endDate": "2025-08-31T23:59:59Z",
+      "image": "https://example.com/summer_festival.jpg",
+      "images": [
+        "https://example.com/summer_festival1.jpg",
+        "https://example.com/summer_festival2.jpg",
+        "https://example.com/summer_festival3.jpg"
+      ],
+      "location": {
+        "latitude": 20.0129,
+        "longitude": 41.4677,
+        "address": "مدينة الباحة",
+        "addressEn": "Al Baha City",
+        "venue": "متنزه الأمير حسام",
+        "venueEn": "Prince Hussam Park"
+      },
+      "category": "festival",
+      "badges": ["family_event", "cultural", "free_entry"],
+      "organizer": "هيئة السياحة - منطقة الباحة",
+      "organizerEn": "Tourism Authority - Al Baha Region",
+      "registrationRequired": false,
+      "entryFee": "مجاني",
+      "entryFeeEn": "Free",
+      "contactPhone": "+966 50 123 4567",
+      "contactEmail": "events@albaha.sa",
+      "tags": ["festival", "summer", "family", "culture"]
+    },
+    {
+      "id": "2",
+      "title": "مهرجان العسل البلدي",
+      "titleEn": "Local Honey Festival",
+      "description": "مهرجان متخصص يعرض أجود أنواع العسل البلدي من منطقة الباحة، مع ورش عمل ومسابقات.",
+      "descriptionEn": "A specialized festival showcasing the finest local honey from Al Baha region, with workshops and competitions.",
+      "startDate": "2025-10-15T00:00:00Z",
+      "endDate": "2025-10-25T23:59:59Z",
+      "image": "https://example.com/honey_festival.jpg",
+      "images": [
+        "https://example.com/honey_festival1.jpg",
+        "https://example.com/honey_festival2.jpg"
+      ],
+      "location": {
+        "latitude": 20.0089,
+        "longitude": 41.4623,
+        "address": "سوق الباحة الشعبي",
+        "addressEn": "Al Baha Traditional Market",
+        "venue": "ساحة السوق الرئيسية",
+        "venueEn": "Main Market Square"
+      },
+      "category": "exhibition",
+      "badges": ["food_event", "shopping", "free_entry"],
+      "organizer": "جمعية النحالين بالباحة",
+      "organizerEn": "Al Baha Beekeepers Association",
+      "registrationRequired": false,
+      "entryFee": "مجاني",
+      "entryFeeEn": "Free",
+      "contactPhone": "+966 50 234 5678",
+      "contactEmail": "honey@albaha.sa",
+      "tags": ["food", "honey", "shopping", "local_products"]
+    },
+    {
+      "id": "3",
+      "title": "رحلة تراثية إلى ذي عين",
+      "titleEn": "Heritage Trip to Thee Ain",
+      "description": "جولة سياحية منظمة لاستكشاف قرية ذي عين الأثرية مع مرشد سياحي متخصص.",
+      "descriptionEn": "An organized tour to explore the ancient village of Thee Ain with a specialized tour guide.",
+      "startDate": "2025-12-20T09:00:00Z",
+      "endDate": "2025-12-20T17:00:00Z",
+      "image": "https://example.com/thee_ain_tour.jpg",
+      "images": [
+        "https://example.com/thee_ain_tour1.jpg"
+      ],
+      "location": {
+        "latitude": 19.9227,
+        "longitude": 41.4442,
+        "address": "قرية ذي عين",
+        "addressEn": "Thee Ain Village",
+        "venue": "نقطة التجمع: فندق الباحة",
+        "venueEn": "Meeting Point: Al Baha Hotel"
+      },
+      "category": "tour",
+      "badges": ["guided_tour", "heritage", "limited_spots"],
+      "organizer": "شركة رحلات الباحة السياحية",
+      "organizerEn": "Al Baha Tourism Trips Company",
+      "registrationRequired": true,
+      "registrationDeadline": "2025-12-18T23:59:59Z",
+      "maxParticipants": 30,
+      "currentParticipants": 18,
+      "entryFee": "150 ريال",
+      "entryFeeEn": "150 SAR",
+      "contactPhone": "+966 50 345 6789",
+      "contactEmail": "tours@albaha.sa",
+      "tags": ["tour", "heritage", "guided", "photography"]
+    },
+    {
+      "id": "4",
+      "title": "مارثون الباحة الجبلي",
+      "titleEn": "Al Baha Mountain Marathon",
+      "description": "سباق جري جبلي سنوي يشمل مسارات متنوعة للمحترفين والهواة.",
+      "descriptionEn": "An annual mountain running race featuring diverse trails for professionals and amateurs.",
+      "startDate": "2025-11-05T07:00:00Z",
+      "endDate": "2025-11-05T13:00:00Z",
+      "image": "https://example.com/marathon.jpg",
+      "images": [
+        "https://example.com/marathon1.jpg",
+        "https://example.com/marathon2.jpg"
+      ],
+      "location": {
+        "latitude": 20.0456,
+        "longitude": 41.5123,
+        "address": "جبل حزنة",
+        "addressEn": "Jabal Hazna",
+        "venue": "نقطة البداية: موقف جبل حزنة",
+        "venueEn": "Starting Point: Jabal Hazna Parking"
+      },
+      "category": "sports",
+      "badges": ["sports_event", "registration_required", "prizes"],
+      "organizer": "الاتحاد السعودي للرياضة للجميع",
+      "organizerEn": "Saudi Sports for All Federation",
+      "registrationRequired": true,
+      "registrationDeadline": "2025-11-01T23:59:59Z",
+      "maxParticipants": 200,
+      "currentParticipants": 87,
+      "entryFee": "100 ريال",
+      "entryFeeEn": "100 SAR",
+      "contactPhone": "+966 50 456 7890",
+      "contactEmail": "marathon@albaha.sa",
+      "tags": ["sports", "marathon", "running", "outdoor"]
+    },
+    {
+      "id": "5",
+      "title": "ورشة التصوير الفوتوغرافي",
+      "titleEn": "Photography Workshop",
+      "description": "ورشة عمل لتعلم أساسيات التصوير الفوتوغرافي للمناظر الطبيعية مع مصور محترف.",
+      "descriptionEn": "A workshop to learn the basics of landscape photography with a professional photographer.",
+      "startDate": "2025-12-15T10:00:00Z",
+      "endDate": "2025-12-15T16:00:00Z",
+      "image": "https://example.com/photography_workshop.jpg",
+      "images": [
+        "https://example.com/photography_workshop1.jpg"
+      ],
+      "location": {
+        "latitude": 20.0129,
+        "longitude": 41.4677,
+        "address": "غابة رغدان",
+        "addressEn": "Raghadan Forest",
+        "venue": "مركز الزوار - غابة رغدان",
+        "venueEn": "Visitor Center - Raghadan Forest"
+      },
+      "category": "workshop",
+      "badges": ["educational", "limited_spots", "equipment_provided"],
+      "organizer": "نادي التصوير بالباحة",
+      "organizerEn": "Al Baha Photography Club",
+      "registrationRequired": true,
+      "registrationDeadline": "2025-12-13T23:59:59Z",
+      "maxParticipants": 15,
+      "currentParticipants": 9,
+      "entryFee": "200 ريال",
+      "entryFeeEn": "200 SAR",
+      "contactPhone": "+966 50 567 8901",
+      "contactEmail": "photo@albaha.sa",
+      "tags": ["workshop", "photography", "education", "nature"]
+    }
+  ]
+}

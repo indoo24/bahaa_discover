@@ -1,0 +1,148 @@
+{
+  "hotels": [
+    {
+      "id": "1",
+      "name": "فندق الباحة بارك",
+      "nameEn": "Al Baha Park Hotel",
+      "rating": 4.5,
+      "reviewsCount": 342,
+      "pricePerNight": 450,
+      "currency": "SAR",
+      "description": "فندق فاخر في قلب الباحة مع إطلالات خلابة على الجبال",
+      "descriptionEn": "Luxury hotel in the heart of Al Baha with stunning mountain views",
+      "images": [
+        "https://example.com/hotel1_1.jpg",
+        "https://example.com/hotel1_2.jpg"
+      ],
+      "location": {
+        "latitude": 20.0089,
+        "longitude": 41.4623,
+        "address": "شارع الملك عبدالعزيز، الباحة",
+        "addressEn": "King Abdulaziz Street, Al Baha"
+      },
+      "amenities": ["wifi", "parking", "restaurant", "pool", "gym", "spa"],
+      "roomTypes": ["single", "double", "suite", "family"],
+      "phone": "+966 50 111 2222",
+      "email": "info@bahapark.com",
+      "website": "https://example.com/bahapark",
+      "isSponsored": true
+    },
+    {
+      "id": "2",
+      "name": "منتجع الغابة الخضراء",
+      "nameEn": "Green Forest Resort",
+      "rating": 4.7,
+      "reviewsCount": 198,
+      "pricePerNight": 650,
+      "currency": "SAR",
+      "description": "منتجع بيئي وسط الطبيعة مع أنشطة خارجية متنوعة",
+      "descriptionEn": "Eco-resort in nature with various outdoor activities",
+      "images": [
+        "https://example.com/hotel2_1.jpg"
+      ],
+      "location": {
+        "latitude": 20.0156,
+        "longitude": 41.4689,
+        "address": "طريق رغدان، الباحة",
+        "addressEn": "Raghadan Road, Al Baha"
+      },
+      "amenities": ["wifi", "parking", "restaurant", "hiking", "bbq", "campfire"],
+      "roomTypes": ["chalet", "cabin", "tent"],
+      "phone": "+966 50 222 3333",
+      "email": "book@greenforest.com",
+      "website": "https://example.com/greenforest",
+      "isSponsored": false
+    },
+    {
+      "id": "3",
+      "name": "فندق التراث",
+      "nameEn": "Heritage Hotel",
+      "rating": 4.3,
+      "reviewsCount": 156,
+      "pricePerNight": 350,
+      "currency": "SAR",
+      "description": "فندق بتصميم تراثي أصيل بالقرب من المواقع الأثرية",
+      "descriptionEn": "Hotel with authentic heritage design near historical sites",
+      "images": [
+        "https://example.com/hotel3_1.jpg",
+        "https://example.com/hotel3_2.jpg"
+      ],
+      "location": {
+        "latitude": 19.9227,
+        "longitude": 41.4442,
+        "address": "المخواة، الباحة",
+        "addressEn": "Al Mikhwah, Al Baha"
+      },
+      "amenities": ["wifi", "parking", "restaurant", "traditional_breakfast"],
+      "roomTypes": ["single", "double", "traditional_suite"],
+      "phone": "+966 50 333 4444",
+      "email": "info@heritagehotel.com",
+      "website": "https://example.com/heritage",
+      "isSponsored": false
+    }
+  ],
+  "tours": [
+    {
+      "id": "1",
+      "name": "جولة الباحة الشاملة",
+      "nameEn": "Complete Al Baha Tour",
+      "duration": "8 hours",
+      "price": 350,
+      "currency": "SAR",
+      "priceIncludes": "transportation,guide,lunch,entrance_fees",
+      "maxParticipants": 15,
+      "rating": 4.8,
+      "reviewsCount": 89,
+      "description": "جولة شاملة تغطي أهم المعالم السياحية في الباحة",
+      "descriptionEn": "Comprehensive tour covering the main tourist attractions in Al Baha",
+      "images": [
+        "https://example.com/tour1_1.jpg"
+      ],
+      "itinerary": [
+        {"time": "9:00 AM", "activity": "الانطلاق من الفندق", "activityEn": "Hotel pickup"},
+        {"time": "10:00 AM", "activity": "زيارة غابة رغدان", "activityEn": "Visit Raghadan Forest"},
+        {"time": "12:00 PM", "activity": "غداء في مطعم محلي", "activityEn": "Lunch at local restaurant"},
+        {"time": "2:00 PM", "activity": "قرية ذي عين", "activityEn": "Thee Ain Village"},
+        {"time": "4:00 PM", "activity": "سوق الباحة الشعبي", "activityEn": "Al Baha Traditional Market"},
+        {"time": "5:00 PM", "activity": "العودة للفندق", "activityEn": "Return to hotel"}
+      ],
+      "includedLocations": ["1", "2", "6"],
+      "phone": "+966 50 444 5555",
+      "email": "tours@bahatours.com",
+      "isSponsored": true,
+      "availableDays": ["sunday", "monday", "tuesday", "wednesday", "thursday"]
+    },
+    {
+      "id": "2",
+      "name": "مغامرة التسلق والطبيعة",
+      "nameEn": "Hiking & Nature Adventure",
+      "duration": "6 hours",
+      "price": 250,
+      "currency": "SAR",
+      "priceIncludes": "transportation,guide,snacks,equipment",
+      "maxParticipants": 10,
+      "rating": 4.9,
+      "reviewsCount": 67,
+      "description": "رحلة مغامرة للمتسلقين ومحبي الطبيعة",
+      "descriptionEn": "Adventure trip for hikers and nature lovers",
+      "images": [
+        "https://example.com/tour2_1.jpg",
+        "https://example.com/tour2_2.jpg"
+      ],
+      "itinerary": [
+        {"time": "7:00 AM", "activity": "الانطلاق من الفندق", "activityEn": "Hotel pickup"},
+        {"time": "8:00 AM", "activity": "بداية التسلق", "activityEn": "Start hiking"},
+        {"time": "10:00 AM", "activity": "الوصول للقمة", "activityEn": "Reach summit"},
+        {"time": "11:30 AM", "activity": "وجبة خفيفة", "activityEn": "Light meal"},
+        {"time": "1:00 PM", "activity": "العودة", "activityEn": "Return"}
+      ],
+      "includedLocations": ["5"],
+      "includedTrails": ["1"],
+      "phone": "+966 50 555 6666",
+      "email": "adventure@bahatours.com",
+      "isSponsored": false,
+      "availableDays": ["friday", "saturday"],
+      "difficultyLevel": "medium"
+    }
+  ]
+}

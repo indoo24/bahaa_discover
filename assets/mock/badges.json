@@ -1,0 +1,174 @@
+{
+  "badges": [
+    {
+      "id": "1",
+      "name": "مستكشف مبتدئ",
+      "nameEn": "Novice Explorer",
+      "description": "قم بزيارة أول مكان سياحي",
+      "descriptionEn": "Visit your first place",
+      "icon": "star",
+      "pointsRequired": 10,
+      "category": "exploration",
+      "rarity": "common",
+      "image": "https://example.com/badge_novice.png"
+    },
+    {
+      "id": "2",
+      "name": "عاشق الطبيعة",
+      "nameEn": "Nature Lover",
+      "description": "قم بزيارة 5 غابات أو منتزهات",
+      "descriptionEn": "Visit 5 forests or parks",
+      "icon": "forest",
+      "pointsRequired": 50,
+      "category": "nature",
+      "rarity": "uncommon",
+      "image": "https://example.com/badge_nature.png"
+    },
+    {
+      "id": "3",
+      "name": "حامي التراث",
+      "nameEn": "Heritage Guardian",
+      "description": "قم بزيارة 3 مواقع تراثية",
+      "descriptionEn": "Visit 3 heritage sites",
+      "icon": "castle",
+      "pointsRequired": 75,
+      "category": "culture",
+      "rarity": "uncommon",
+      "image": "https://example.com/badge_heritage.png"
+    },
+    {
+      "id": "4",
+      "name": "متسلق الجبال",
+      "nameEn": "Mountain Climber",
+      "description": "أكمل 3 مسارات صعبة",
+      "descriptionEn": "Complete 3 hard trails",
+      "icon": "mountain",
+      "pointsRequired": 100,
+      "category": "adventure",
+      "rarity": "rare",
+      "image": "https://example.com/badge_climber.png"
+    },
+    {
+      "id": "5",
+      "name": "مصور محترف",
+      "nameEn": "Pro Photographer",
+      "description": "التقط صوراً في 10 مواقع مختلفة",
+      "descriptionEn": "Take photos at 10 different locations",
+      "icon": "camera",
+      "pointsRequired": 80,
+      "category": "photography",
+      "rarity": "rare",
+      "image": "https://example.com/badge_photographer.png"
+    },
+    {
+      "id": "6",
+      "name": "الزائر المخلص",
+      "nameEn": "Loyal Visitor",
+      "description": "افتح التطبيق لمدة 7 أيام متتالية",
+      "descriptionEn": "Open the app for 7 consecutive days",
+      "icon": "calendar",
+      "pointsRequired": 50,
+      "category": "engagement",
+      "rarity": "uncommon",
+      "image": "https://example.com/badge_loyal.png"
+    },
+    {
+      "id": "7",
+      "name": "سفير الباحة",
+      "nameEn": "Al Baha Ambassador",
+      "description": "احصل على 500 نقطة إجمالية",
+      "descriptionEn": "Earn 500 total points",
+      "icon": "trophy",
+      "pointsRequired": 500,
+      "category": "achievement",
+      "rarity": "epic",
+      "image": "https://example.com/badge_ambassador.png"
+    },
+    {
+      "id": "8",
+      "name": "مستكشف شامل",
+      "nameEn": "Complete Explorer",
+      "description": "قم بزيارة جميع الأماكن المتاحة",
+      "descriptionEn": "Visit all available places",
+      "icon": "map",
+      "pointsRequired": 1000,
+      "category": "exploration",
+      "rarity": "legendary",
+      "image": "https://example.com/badge_complete.png"
+    },
+    {
+      "id": "9",
+      "name": "عضو بريميوم",
+      "nameEn": "Premium Member",
+      "description": "قم بالترقية إلى العضوية المميزة",
+      "descriptionEn": "Upgrade to premium membership",
+      "icon": "crown",
+      "pointsRequired": 0,
+      "category": "premium",
+      "rarity": "epic",
+      "image": "https://example.com/badge_premium.png"
+    },
+    {
+      "id": "10",
+      "name": "داعم المنتجات المحلية",
+      "nameEn": "Local Products Supporter",
+      "description": "اشتري من 5 عائلات منتجة مختلفة",
+      "descriptionEn": "Purchase from 5 different local families",
+      "icon": "shopping",
+      "pointsRequired": 150,
+      "category": "community",
+      "rarity": "rare",
+      "image": "https://example.com/badge_supporter.png"
+    }
+  ],
+  "pointsActions": [
+    {
+      "action": "visit_place",
+      "points": 10,
+      "description": "زيارة مكان سياحي",
+      "descriptionEn": "Visit a tourist place"
+    },
+    {
+      "action": "check_in",
+      "points": 5,
+      "description": "تسجيل وصول في موقع",
+      "descriptionEn": "Check-in at a location"
+    },
+    {
+      "action": "daily_open",
+      "points": 2,
+      "description": "فتح التطبيق يومياً",
+      "descriptionEn": "Open app daily"
+    },
+    {
+      "action": "complete_trail",
+      "points": 20,
+      "description": "إكمال مسار مشي",
+      "descriptionEn": "Complete a hiking trail"
+    },
+    {
+      "action": "share_place",
+      "points": 3,
+      "description": "مشاركة مكان",
+      "descriptionEn": "Share a place"
+    },
+    {
+      "action": "write_review",
+      "points": 8,
+      "description": "كتابة تقييم",
+      "descriptionEn": "Write a review"
+    },
+    {
+      "action": "scan_qr",
+      "points": 5,
+      "description": "مسح رمز QR",
+      "descriptionEn": "Scan QR code"
+    },
+    {
+      "action": "purchase_product",
+      "points": 15,
+      "description": "شراء منتج محلي",
+      "descriptionEn": "Purchase local product"
+    }
+  ]
+}

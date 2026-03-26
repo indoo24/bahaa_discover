@@ -1,0 +1,176 @@
+{
+  "guides": [
+    {
+      "id": "1",
+      "title": "دليل الباحة الشامل 2025",
+      "titleEn": "Complete Al Baha Guide 2025",
+      "author": "فريق اكتشف الباحة",
+      "authorEn": "Bahaa Discover Team",
+      "price": 29.99,
+      "currency": "SAR",
+      "pages": 150,
+      "format": "PDF",
+      "fileSize": "25 MB",
+      "rating": 4.8,
+      "reviewsCount": 234,
+      "description": "دليل شامل يحتوي على معلومات مفصلة عن جميع المعالم السياحية، المطاعم، الفنادق، والأنشطة في منطقة الباحة",
+      "descriptionEn": "Comprehensive guide containing detailed information about all tourist attractions, restaurants, hotels, and activities in Al Baha region",
+      "coverImage": "https://example.com/guide1_cover.jpg",
+      "samplePages": [
+        "https://example.com/guide1_sample1.jpg",
+        "https://example.com/guide1_sample2.jpg"
+      ],
+      "contents": [
+        "مقدمة عن منطقة الباحة",
+        "أفضل 20 مكان سياحي",
+        "المطاعم والكافيهات المميزة",
+        "الفنادق والمنتجعات",
+        "مسارات المشي والتسلق",
+        "الأحداث والفعاليات الموسمية",
+        "العائلات المنتجة والمنتجات المحلية",
+        "نصائح وإرشادات السفر"
+      ],
+      "contentsEn": [
+        "Introduction to Al Baha Region",
+        "Top 20 Tourist Places",
+        "Featured Restaurants and Cafes",
+        "Hotels and Resorts",
+        "Hiking and Climbing Trails",
+        "Seasonal Events and Activities",
+        "Local Families and Products",
+        "Travel Tips and Guidelines"
+      ],
+      "category": "comprehensive",
+      "isPremium": false,
+      "tags": ["complete_guide", "tourist_attractions", "dining", "accommodation"]
+    },
+    {
+      "id": "2",
+      "title": "دليل مسارات المشي في الباحة",
+      "titleEn": "Al Baha Hiking Trails Guide",
+      "author": "نادي الباحة للمشي",
+      "authorEn": "Al Baha Hiking Club",
+      "price": 19.99,
+      "currency": "SAR",
+      "pages": 80,
+      "format": "PDF",
+      "fileSize": "15 MB",
+      "rating": 4.9,
+      "reviewsCount": 156,
+      "description": "دليل متخصص يغطي أكثر من 15 مسار مشي مع خرائط تفصيلية ونصائح السلامة",
+      "descriptionEn": "Specialized guide covering more than 15 hiking trails with detailed maps and safety tips",
+      "coverImage": "https://example.com/guide2_cover.jpg",
+      "samplePages": [
+        "https://example.com/guide2_sample1.jpg"
+      ],
+      "contents": [
+        "مقدمة في رياضة المشي الجبلي",
+        "معدات التسلق الضرورية",
+        "مسارات للمبتدئين",
+        "مسارات متوسطة الصعوبة",
+        "مسارات للمحترفين",
+        "خرائط GPS قابلة للتحميل",
+        "نصائح السلامة",
+        "أفضل المواسم للتسلق"
+      ],
+      "contentsEn": [
+        "Introduction to Mountain Hiking",
+        "Essential Hiking Equipment",
+        "Beginner Trails",
+        "Intermediate Trails",
+        "Advanced Trails",
+        "Downloadable GPS Maps",
+        "Safety Tips",
+        "Best Seasons for Hiking"
+      ],
+      "category": "specialized",
+      "isPremium": true,
+      "tags": ["hiking", "trails", "adventure", "maps"]
+    },
+    {
+      "id": "3",
+      "title": "دليل التراث والثقافة",
+      "titleEn": "Heritage and Culture Guide",
+      "author": "د. عبدالله الغامدي",
+      "authorEn": "Dr. Abdullah Al-Ghamdi",
+      "price": 24.99,
+      "currency": "SAR",
+      "pages": 120,
+      "format": "PDF",
+      "fileSize": "30 MB",
+      "rating": 4.7,
+      "reviewsCount": 89,
+      "description": "دليل ثقافي يستكشف تاريخ وتراث منطقة الباحة",
+      "descriptionEn": "Cultural guide exploring the history and heritage of Al Baha region",
+      "coverImage": "https://example.com/guide3_cover.jpg",
+      "samplePages": [
+        "https://example.com/guide3_sample1.jpg",
+        "https://example.com/guide3_sample2.jpg"
+      ],
+      "contents": [
+        "تاريخ منطقة الباحة",
+        "القرى التراثية",
+        "العمارة التقليدية",
+        "الحرف اليدوية",
+        "العادات والتقاليد",
+        "الأكلات الشعبية",
+        "الفنون والموسيقى التقليدية",
+        "المتاحف والمواقع الأثرية"
+      ],
+      "contentsEn": [
+        "History of Al Baha Region",
+        "Heritage Villages",
+        "Traditional Architecture",
+        "Handicrafts",
+        "Customs and Traditions",
+        "Traditional Foods",
+        "Traditional Arts and Music",
+        "Museums and Archaeological Sites"
+      ],
+      "category": "specialized",
+      "isPremium": false,
+      "tags": ["heritage", "culture", "history", "traditions"]
+    },
+    {
+      "id": "4",
+      "name": "دليل المصور: أفضل زوايا التصوير",
+      "titleEn": "Photographer's Guide: Best Photo Spots",
+      "author": "استوديو الباحة للتصوير",
+      "authorEn": "Al Baha Photography Studio",
+      "price": 15.99,
+      "currency": "SAR",
+      "pages": 60,
+      "format": "PDF",
+      "fileSize": "40 MB",
+      "rating": 4.9,
+      "reviewsCount": 312,
+      "description": "دليل مصور يحتوي على أفضل الأماكن والأوقات لالتقاط صور احترافية",
+      "descriptionEn": "Photography guide with best locations and times for professional shots",
+      "coverImage": "https://example.com/guide4_cover.jpg",
+      "samplePages": [
+        "https://example.com/guide4_sample1.jpg"
+      ],
+      "contents": [
+        "أساسيات التصوير الطبيعي",
+        "أفضل 30 موقع للتصوير",
+        "التصوير في أوقات مختلفة",
+        "إعدادات الكاميرا الموصى بها",
+        "نصائح لتصوير المناظر الطبيعية",
+        "تصوير النجوم والمجرات",
+        "معالجة الصور"
+      ],
+      "contentsEn": [
+        "Nature Photography Basics",
+        "Top 30 Photo Locations",
+        "Photography at Different Times",
+        "Recommended Camera Settings",
+        "Landscape Photography Tips",
+        "Stars and Galaxy Photography",
+        "Photo Editing"
+      ],
+      "category": "specialized",
+      "isPremium": true,
+      "tags": ["photography", "photo_spots", "professional", "tutorial"]
+    }
+  ]
+}

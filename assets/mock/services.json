@@ -1,0 +1,107 @@
+{
+  "services": {
+    "weather": {
+      "current": {
+        "temperature": 22,
+        "condition": "sunny",
+        "humidity": 45,
+        "windSpeed": 12,
+        "description": "مشمس مع درجة حرارة معتدلة",
+        "descriptionEn": "Sunny with moderate temperature"
+      },
+      "forecast": [
+        {
+          "date": "2025-12-10",
+          "tempMax": 24,
+          "tempMin": 18,
+          "condition": "sunny",
+          "precipitation": 0
+        },
+        {
+          "date": "2025-12-11",
+          "tempMax": 23,
+          "tempMin": 17,
+          "condition": "partly_cloudy",
+          "precipitation": 10
+        },
+        {
+          "date": "2025-12-12",
+          "tempMax": 21,
+          "tempMin": 16,
+          "condition": "cloudy",
+          "precipitation": 30
+        }
+      ]
+    },
+    "emergencyContacts": [
+      {
+        "name": "الطوارئ العامة",
+        "nameEn": "General Emergency",
+        "number": "911",
+        "icon": "emergency"
+      },
+      {
+        "name": "الدفاع المدني",
+        "nameEn": "Civil Defense",
+        "number": "998",
+        "icon": "fire"
+      },
+      {
+        "name": "الشرطة",
+        "nameEn": "Police",
+        "number": "999",
+        "icon": "police"
+      },
+      {
+        "name": "الهلال الأحمر",
+        "nameEn": "Red Crescent",
+        "number": "997",
+        "icon": "medical"
+      },
+      {
+        "name": "هيئة السياحة",
+        "nameEn": "Tourism Authority",
+        "number": "+966 11 880 8855",
+        "icon": "info"
+      }
+    ],
+    "quickSuggestions": [
+      {
+        "id": "s1",
+        "title": "جولة صباحية",
+        "titleEn": "Morning Tour",
+        "description": "ابدأ يومك بنزهة في غابة رغدان",
+        "descriptionEn": "Start your day with a walk in Raghadan Forest",
+        "icon": "sunrise",
+        "placeId": "1"
+      },
+      {
+        "id": "s2",
+        "title": "تجربة تراثية",
+        "titleEn": "Heritage Experience",
+        "description": "زر قرية ذي عين الأثرية",
+        "descriptionEn": "Visit Thee Ain Heritage Village",
+        "icon": "heritage",
+        "placeId": "2"
+      },
+      {
+        "id": "s3",
+        "title": "نزهة عائلية",
+        "titleEn": "Family Outing",
+        "description": "استمتع بوقتك في منتزه الأمير حسام",
+        "descriptionEn": "Enjoy your time at Prince Hussam Park",
+        "icon": "family",
+        "placeId": "3"
+      },
+      {
+        "id": "s4",
+        "title": "تسوق محلي",
+        "titleEn": "Local Shopping",
+        "description": "اكتشف سوق الباحة الشعبي",
+        "descriptionEn": "Discover Al Baha Traditional Market",
+        "icon": "shopping",
+        "placeId": "6"
+      }
+    ]
+  }
+}

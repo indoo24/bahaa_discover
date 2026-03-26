@@ -1,0 +1,228 @@
+{
+  "families": [
+    {
+      "id": "1",
+      "name": "عائلة الغامدي للعسل الطبيعي",
+      "nameEn": "Al Ghamdi Family for Natural Honey",
+      "category": "honey",
+      "rating": 4.9,
+      "reviewsCount": 234,
+      "description": "منتجون محليون متخصصون في العسل البلدي الطبيعي بأنواعه المختلفة من مناحل الباحة.",
+      "descriptionEn": "Local producers specializing in various types of natural local honey from Al Baha apiaries.",
+      "image": "https://example.com/ghamdi_family.jpg",
+      "images": [
+        "https://example.com/ghamdi_family1.jpg",
+        "https://example.com/ghamdi_family2.jpg"
+      ],
+      "products": [
+        {
+          "id": "p1",
+          "name": "عسل السدر",
+          "nameEn": "Sidr Honey",
+          "price": 250,
+          "unit": "kg",
+          "image": "https://example.com/sidr_honey.jpg"
+        },
+        {
+          "id": "p2",
+          "name": "عسل الطلح",
+          "nameEn": "Talh Honey",
+          "price": 180,
+          "unit": "kg",
+          "image": "https://example.com/talh_honey.jpg"
+        },
+        {
+          "id": "p3",
+          "name": "عسل الزهور",
+          "nameEn": "Flower Honey",
+          "price": 150,
+          "unit": "kg",
+          "image": "https://example.com/flower_honey.jpg"
+        }
+      ],
+      "contact": {
+        "phone": "+966 50 111 2222",
+        "whatsapp": "+966 50 111 2222",
+        "email": "ghamdi.honey@example.com"
+      },
+      "location": {
+        "latitude": 20.0089,
+        "longitude": 41.4623,
+        "address": "سوق الباحة الشعبي، محل رقم 15",
+        "addressEn": "Al Baha Traditional Market, Shop No. 15"
+      },
+      "openingHours": "9:00 AM - 9:00 PM",
+      "deliveryAvailable": true,
+      "verified": true,
+      "tags": ["honey", "organic", "local", "verified"]
+    },
+    {
+      "id": "2",
+      "name": "أسرة الزهراني للحرف اليدوية",
+      "nameEn": "Al Zahrani Family for Handicrafts",
+      "category": "handicrafts",
+      "rating": 4.7,
+      "reviewsCount": 156,
+      "description": "إنتاج وبيع الحرف اليدوية التقليدية والمنتجات التراثية من صناعة محلية.",
+      "descriptionEn": "Production and sale of traditional handicrafts and heritage products made locally.",
+      "image": "https://example.com/zahrani_family.jpg",
+      "images": [
+        "https://example.com/zahrani_family1.jpg",
+        "https://example.com/zahrani_family2.jpg"
+      ],
+      "products": [
+        {
+          "id": "p4",
+          "name": "سلة قش مزخرفة",
+          "nameEn": "Decorated Straw Basket",
+          "price": 85,
+          "unit": "piece",
+          "image": "https://example.com/basket.jpg"
+        },
+        {
+          "id": "p5",
+          "name": "مفرش يدوي تقليدي",
+          "nameEn": "Traditional Handmade Tablecloth",
+          "price": 120,
+          "unit": "piece",
+          "image": "https://example.com/tablecloth.jpg"
+        },
+        {
+          "id": "p6",
+          "name": "جلسة أرضية صغيرة",
+          "nameEn": "Small Floor Seating",
+          "price": 200,
+          "unit": "set",
+          "image": "https://example.com/seating.jpg"
+        }
+      ],
+      "contact": {
+        "phone": "+966 50 222 3333",
+        "whatsapp": "+966 50 222 3333",
+        "email": "zahrani.crafts@example.com"
+      },
+      "location": {
+        "latitude": 20.0089,
+        "longitude": 41.4623,
+        "address": "سوق الباحة الشعبي، محل رقم 28",
+        "addressEn": "Al Baha Traditional Market, Shop No. 28"
+      },
+      "openingHours": "9:00 AM - 10:00 PM",
+      "deliveryAvailable": true,
+      "verified": true,
+      "tags": ["handicrafts", "traditional", "handmade", "verified"]
+    },
+    {
+      "id": "3",
+      "name": "منتجات الدوسري الزراعية",
+      "nameEn": "Al Dosari Agricultural Products",
+      "category": "agriculture",
+      "rating": 4.8,
+      "reviewsCount": 189,
+      "description": "منتجات زراعية طازجة من مزارع الباحة، تشمل الفواكه والخضروات العضوية.",
+      "descriptionEn": "Fresh agricultural products from Al Baha farms, including organic fruits and vegetables.",
+      "image": "https://example.com/dosari_family.jpg",
+      "images": [
+        "https://example.com/dosari_family1.jpg",
+        "https://example.com/dosari_family2.jpg"
+      ],
+      "products": [
+        {
+          "id": "p7",
+          "name": "رمان بلدي",
+          "nameEn": "Local Pomegranate",
+          "price": 20,
+          "unit": "kg",
+          "image": "https://example.com/pomegranate.jpg"
+        },
+        {
+          "id": "p8",
+          "name": "تين طازج",
+          "nameEn": "Fresh Figs",
+          "price": 35,
+          "unit": "kg",
+          "image": "https://example.com/figs.jpg"
+        },
+        {
+          "id": "p9",
+          "name": "عنب محلي",
+          "nameEn": "Local Grapes",
+          "price": 25,
+          "unit": "kg",
+          "image": "https://example.com/grapes.jpg"
+        }
+      ],
+      "contact": {
+        "phone": "+966 50 333 4444",
+        "whatsapp": "+966 50 333 4444",
+        "email": "dosari.farm@example.com"
+      },
+      "location": {
+        "latitude": 20.0156,
+        "longitude": 41.4689,
+        "address": "طريق المخواة، مزرعة الدوسري",
+        "addressEn": "Al Mikhwah Road, Al Dosari Farm"
+      },
+      "openingHours": "7:00 AM - 7:00 PM",
+      "deliveryAvailable": true,
+      "verified": true,
+      "tags": ["agriculture", "organic", "fresh", "verified"]
+    },
+    {
+      "id": "4",
+      "name": "بيت القهوة العربية",
+      "nameEn": "Arabic Coffee House",
+      "category": "coffee",
+      "rating": 4.6,
+      "reviewsCount": 312,
+      "description": "محمصة قهوة تقليدية تقدم أفضل أنواع البن العربي المحمص بطريقة تقليدية.",
+      "descriptionEn": "A traditional coffee roastery offering the finest types of Arabic coffee roasted in traditional way.",
+      "image": "https://example.com/coffee_house.jpg",
+      "images": [
+        "https://example.com/coffee_house1.jpg",
+        "https://example.com/coffee_house2.jpg"
+      ],
+      "products": [
+        {
+          "id": "p10",
+          "name": "قهوة عربية خاصة",
+          "nameEn": "Special Arabic Coffee",
+          "price": 80,
+          "unit": "kg",
+          "image": "https://example.com/arabic_coffee.jpg"
+        },
+        {
+          "id": "p11",
+          "name": "قهوة بالزعفران",
+          "nameEn": "Saffron Coffee",
+          "price": 120,
+          "unit": "kg",
+          "image": "https://example.com/saffron_coffee.jpg"
+        },
+        {
+          "id": "p12",
+          "name": "قهوة بالهيل",
+          "nameEn": "Cardamom Coffee",
+          "price": 90,
+          "unit": "kg",
+          "image": "https://example.com/cardamom_coffee.jpg"
+        }
+      ],
+      "contact": {
+        "phone": "+966 50 444 5555",
+        "whatsapp": "+966 50 444 5555",
+        "email": "coffee@example.com"
+      },
+      "location": {
+        "latitude": 20.0089,
+        "longitude": 41.4623,
+        "address": "سوق الباحة الشعبي، محل رقم 7",
+        "addressEn": "Al Baha Traditional Market, Shop No. 7"
+      },
+      "openingHours": "8:00 AM - 11:00 PM",
+      "deliveryAvailable": true,
+      "verified": true,
+      "tags": ["coffee", "traditional", "roasted", "verified"]
+    }
+  ]
+}

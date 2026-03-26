@@ -1,0 +1,240 @@
+{
+  "tripSuggestions": [
+    {
+      "id": "1",
+      "title": "رحلة يوم واحد: جولة الطبيعة",
+      "titleEn": "One Day Trip: Nature Tour",
+      "duration": "8 hours",
+      "difficulty": "easy",
+      "description": "استكشف أجمل المناظر الطبيعية في الباحة خلال يوم واحد",
+      "descriptionEn": "Explore the most beautiful natural scenery in Al Baha in one day",
+      "image": "https://example.com/nature_tour.jpg",
+      "places": ["1", "3", "4"],
+      "itinerary": [
+        {
+          "time": "8:00 AM",
+          "place": "غابة رغدان",
+          "placeEn": "Raghadan Forest",
+          "placeId": "1",
+          "duration": "2 hours",
+          "activity": "نزهة صباحية وتصوير",
+          "activityEn": "Morning walk and photography"
+        },
+        {
+          "time": "11:00 AM",
+          "place": "منتزه الأمير حسام",
+          "placeEn": "Prince Hussam Park",
+          "placeId": "3",
+          "duration": "2 hours",
+          "activity": "استراحة وغداء",
+          "activityEn": "Rest and lunch"
+        },
+        {
+          "time": "2:00 PM",
+          "place": "غابة الشكران",
+          "placeEn": "Al Shukran Forest",
+          "placeId": "4",
+          "duration": "3 hours",
+          "activity": "جولة المشي والاستمتاع بالطبيعة",
+          "activityEn": "Hiking and enjoying nature"
+        }
+      ],
+      "estimatedCost": "150 SAR per person",
+      "tips": [
+        "ارتداء أحذية مريحة للمشي",
+        "إحضار كاميرا للتصوير",
+        "حمل مياه كافية",
+        "استخدام واقي الشمس"
+      ],
+      "tipsEn": [
+        "Wear comfortable walking shoes",
+        "Bring a camera",
+        "Carry sufficient water",
+        "Use sunscreen"
+      ],
+      "bestSeason": "spring_autumn",
+      "suitableFor": ["families", "couples", "friends"],
+      "tags": ["nature", "easy", "photography", "family_friendly"]
+    },
+    {
+      "id": "2",
+      "title": "رحلة يومين: تراث وطبيعة",
+      "titleEn": "Two Days Trip: Heritage and Nature",
+      "duration": "2 days",
+      "difficulty": "medium",
+      "description": "جولة شاملة تجمع بين التراث والطبيعة الخلابة",
+      "descriptionEn": "A comprehensive tour combining heritage and stunning nature",
+      "image": "https://example.com/heritage_nature_tour.jpg",
+      "places": ["1", "2", "3", "4", "6"],
+      "itinerary": [
+        {
+          "day": 1,
+          "items": [
+            {
+              "time": "9:00 AM",
+              "place": "قرية ذي عين الأثرية",
+              "placeEn": "Thee Ain Heritage Village",
+              "placeId": "2",
+              "duration": "3 hours",
+              "activity": "جولة تراثية مع مرشد",
+              "activityEn": "Heritage tour with guide"
+            },
+            {
+              "time": "1:00 PM",
+              "place": "سوق الباحة الشعبي",
+              "placeEn": "Al Baha Traditional Market",
+              "placeId": "6",
+              "duration": "2 hours",
+              "activity": "غداء وتسوق",
+              "activityEn": "Lunch and shopping"
+            },
+            {
+              "time": "4:00 PM",
+              "place": "غابة رغدان",
+              "placeEn": "Raghadan Forest",
+              "placeId": "1",
+              "duration": "2 hours",
+              "activity": "نزهة مسائية",
+              "activityEn": "Evening walk"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "items": [
+            {
+              "time": "8:00 AM",
+              "place": "غابة الشكران",
+              "placeEn": "Al Shukran Forest",
+              "placeId": "4",
+              "duration": "3 hours",
+              "activity": "رحلة مشي طويلة",
+              "activityEn": "Long hiking trip"
+            },
+            {
+              "time": "12:00 PM",
+              "place": "منتزه الأمير حسام",
+              "placeEn": "Prince Hussam Park",
+              "placeId": "3",
+              "duration": "2 hours",
+              "activity": "غداء واستراحة",
+              "activityEn": "Lunch and rest"
+            }
+          ]
+        }
+      ],
+      "estimatedCost": "400 SAR per person",
+      "accommodationSuggestion": "فندق الباحة بارك - 250 ريال / ليلة",
+      "accommodationSuggestionEn": "Al Baha Park Hotel - 250 SAR / night",
+      "tips": [
+        "حجز الفندق مسبقاً",
+        "تخصيص وقت كافٍ لكل موقع",
+        "شراء الهدايا من السوق الشعبي",
+        "التقاط صور تذكارية"
+      ],
+      "tipsEn": [
+        "Book hotel in advance",
+        "Allocate sufficient time for each location",
+        "Buy souvenirs from the traditional market",
+        "Take memorable photos"
+      ],
+      "bestSeason": "year_round",
+      "suitableFor": ["families", "couples"],
+      "tags": ["heritage", "nature", "culture", "comprehensive"]
+    },
+    {
+      "id": "3",
+      "title": "رحلة عائلية: متعة للجميع",
+      "titleEn": "Family Trip: Fun for Everyone",
+      "duration": "1 day",
+      "difficulty": "easy",
+      "description": "رحلة مثالية للعائلات مع أنشطة مناسبة للأطفال",
+      "descriptionEn": "Perfect trip for families with kid-friendly activities",
+      "image": "https://example.com/family_trip.jpg",
+      "places": ["3", "6"],
+      "itinerary": [
+        {
+          "time": "10:00 AM",
+          "place": "منتزه الأمير حسام",
+          "placeEn": "Prince Hussam Park",
+          "placeId": "3",
+          "duration": "4 hours",
+          "activity": "ألعاب أطفال ونشاطات عائلية",
+          "activityEn": "Kids playground and family activities"
+        },
+        {
+          "time": "2:00 PM",
+          "place": "سوق الباحة الشعبي",
+          "placeEn": "Al Baha Traditional Market",
+          "placeId": "6",
+          "duration": "3 hours",
+          "activity": "غداء وتسوق ومأكولات تقليدية",
+          "activityEn": "Lunch, shopping and traditional food"
+        }
+      ],
+      "estimatedCost": "200 SAR per family",
+      "tips": [
+        "إحضار ملابس إضافية للأطفال",
+        "توفير وجبات خفيفة",
+        "الوصول مبكراً للحصول على مكان جيد",
+        "جلب ألعاب خارجية"
+      ],
+      "tipsEn": [
+        "Bring extra clothes for kids",
+        "Provide snacks",
+        "Arrive early to get a good spot",
+        "Bring outdoor toys"
+      ],
+      "bestSeason": "year_round",
+      "suitableFor": ["families"],
+      "tags": ["family_friendly", "kids", "easy", "fun"]
+    },
+    {
+      "id": "4",
+      "title": "رحلة المغامرة: للباحثين عن الإثارة",
+      "titleEn": "Adventure Trip: For Thrill Seekers",
+      "duration": "1 day",
+      "difficulty": "hard",
+      "description": "رحلة مليئة بالتحديات والمغامرات الجبلية",
+      "descriptionEn": "A trip full of challenges and mountain adventures",
+      "image": "https://example.com/adventure_trip.jpg",
+      "places": ["4", "5"],
+      "itinerary": [
+        {
+          "time": "7:00 AM",
+          "place": "جبل حزنة",
+          "placeEn": "Jabal Hazna",
+          "placeId": "5",
+          "duration": "4 hours",
+          "activity": "تسلق الجبل وتصوير الإطلالات",
+          "activityEn": "Mountain climbing and viewpoint photography"
+        },
+        {
+          "time": "12:00 PM",
+          "place": "غابة الشكران",
+          "placeEn": "Al Shukran Forest",
+          "placeId": "4",
+          "duration": "4 hours",
+          "activity": "رحلة مشي طويلة واستكشاف",
+          "activityEn": "Long hiking and exploration"
+        }
+      ],
+      "estimatedCost": "100 SAR per person",
+      "tips": [
+        "مستوى لياقة بدنية جيد مطلوب",
+        "إحضار معدات التسلق والمشي",
+        "حمل مياه وطعام كافٍ",
+        "الالتزام بتعليمات السلامة"
+      ],
+      "tipsEn": [
+        "Good fitness level required",
+        "Bring climbing and hiking gear",
+        "Carry sufficient water and food",
+        "Follow safety instructions"
+      ],
+      "bestSeason": "spring_autumn",
+      "suitableFor": ["adventure_seekers", "athletes"],
+      "tags": ["adventure", "hiking", "challenging", "outdoor"]
+    }
+  ]
+}

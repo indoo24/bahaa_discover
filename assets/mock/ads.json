@@ -1,0 +1,77 @@
+{
+  "ads": [
+    {
+      "id": "1",
+      "type": "banner",
+      "title": "فندق الباحة بارك",
+      "titleEn": "Al Baha Park Hotel",
+      "description": "احجز الآن واحصل على خصم 20%",
+      "descriptionEn": "Book now and get 20% discount",
+      "image": "https://example.com/ad_hotel1.jpg",
+      "actionUrl": "https://example.com/hotel-booking",
+      "actionText": "احجز الآن",
+      "actionTextEn": "Book Now",
+      "category": "accommodation",
+      "priority": 1
+    },
+    {
+      "id": "2",
+      "type": "card",
+      "title": "مطعم الغابة الخضراء",
+      "titleEn": "Green Forest Restaurant",
+      "description": "تذوق أشهى الأطباق المحلية",
+      "descriptionEn": "Taste the best local dishes",
+      "image": "https://example.com/ad_restaurant1.jpg",
+      "actionUrl": "https://example.com/restaurant",
+      "actionText": "اطلب الآن",
+      "actionTextEn": "Order Now",
+      "category": "dining",
+      "priority": 2
+    },
+    {
+      "id": "3",
+      "type": "banner",
+      "title": "رحلات سياحية منظمة",
+      "titleEn": "Organized Tours",
+      "description": "اكتشف الباحة مع مرشد سياحي محترف",
+      "descriptionEn": "Discover Al Baha with a professional guide",
+      "image": "https://example.com/ad_tours1.jpg",
+      "actionUrl": "https://example.com/tours",
+      "actionText": "استكشف",
+      "actionTextEn": "Explore",
+      "category": "tours",
+      "priority": 1
+    },
+    {
+      "id": "4",
+      "type": "sponsored_place",
+      "title": "غابة الشكران - موقع مميز",
+      "titleEn": "Al Shukran Forest - Featured Location",
+      "description": "أجمل غابة في الباحة للعائلات",
+      "descriptionEn": "The most beautiful forest in Al Baha for families",
+      "image": "https://example.com/ad_shukran.jpg",
+      "linkedPlaceId": "4",
+      "category": "sponsored_location",
+      "priority": 3
+    },
+    {
+      "id": "5",
+      "type": "card",
+      "title": "ترقية للعضوية المميزة",
+      "titleEn": "Upgrade to Premium",
+      "description": "استمتع بمزايا حصرية وتنزيلات بلا حدود",
+      "descriptionEn": "Enjoy exclusive benefits and unlimited downloads",
+      "image": "https://example.com/ad_premium.jpg",
+      "actionUrl": "internal://premium",
+      "actionText": "ترقية الآن",
+      "actionTextEn": "Upgrade Now",
+      "category": "premium",
+      "priority": 1
+    }
+  ],
+  "adSettings": {
+    "bannerFrequency": 3,
+    "cardFrequency": 5,
+    "showAdsForPremium": false
+  }
+}

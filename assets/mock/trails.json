@@ -1,0 +1,177 @@
+{
+  "trails": [
+    {
+      "id": "1",
+      "name": "مسار قمة جبل حزنة",
+      "nameEn": "Jabal Hazna Peak Trail",
+      "difficulty": "hard",
+      "distanceKm": 8.5,
+      "durationMinutes": 180,
+      "elevationGain": 650,
+      "rating": 4.7,
+      "reviewsCount": 89,
+      "description": "مسار تسلق صعب يأخذك إلى قمة جبل حزنة مع إطلالات بانورامية مذهلة على المنطقة.",
+      "descriptionEn": "A challenging hiking trail that takes you to the peak of Jabal Hazna with stunning panoramic views of the region.",
+      "images": [
+        "https://example.com/trail_hazna1.jpg",
+        "https://example.com/trail_hazna2.jpg"
+      ],
+      "startLocation": {
+        "latitude": 20.0456,
+        "longitude": 41.5123,
+        "name": "موقف جبل حزنة",
+        "nameEn": "Jabal Hazna Parking"
+      },
+      "safetyNotes": [
+        "إحضار كمية كافية من الماء (2 لتر على الأقل)",
+        "ارتداء أحذية التسلق المناسبة",
+        "تجنب المسار في الأيام الممطرة",
+        "السير مع مجموعة أو مرشد محلي"
+      ],
+      "safetyNotesEn": [
+        "Bring sufficient water (at least 2 liters)",
+        "Wear proper hiking boots",
+        "Avoid the trail on rainy days",
+        "Hike with a group or local guide"
+      ],
+      "waypoints": [
+        {"name": "نقطة البداية", "latitude": 20.0456, "longitude": 41.5123},
+        {"name": "نقطة الراحة الأولى", "latitude": 20.0478, "longitude": 41.5145},
+        {"name": "القمة", "latitude": 20.0501, "longitude": 41.5167}
+      ],
+      "facilities": ["parking", "trail_markers", "rest_areas"],
+      "bestSeason": "spring_autumn",
+      "crowdLevel": "low",
+      "isPremium": false,
+      "tags": ["challenging", "scenic_views", "mountain", "adventure"]
+    },
+    {
+      "id": "2",
+      "name": "مسار غابة رغدان الدائري",
+      "nameEn": "Raghadan Forest Loop",
+      "difficulty": "easy",
+      "distanceKm": 3.2,
+      "durationMinutes": 60,
+      "elevationGain": 80,
+      "rating": 4.9,
+      "reviewsCount": 234,
+      "description": "مسار سهل ومريح عبر غابة رغدان، مثالي للعائلات والمبتدئين.",
+      "descriptionEn": "An easy and comfortable trail through Raghadan Forest, perfect for families and beginners.",
+      "images": [
+        "https://example.com/trail_raghadan1.jpg",
+        "https://example.com/trail_raghadan2.jpg"
+      ],
+      "startLocation": {
+        "latitude": 20.0129,
+        "longitude": 41.4677,
+        "name": "مدخل غابة رغدان",
+        "nameEn": "Raghadan Forest Entrance"
+      },
+      "safetyNotes": [
+        "المسار مناسب لجميع الأعمار",
+        "إحضار وجبات خفيفة ومياه",
+        "البقاء على المسار المحدد"
+      ],
+      "safetyNotesEn": [
+        "Suitable for all ages",
+        "Bring snacks and water",
+        "Stay on marked trail"
+      ],
+      "waypoints": [
+        {"name": "مدخل الغابة", "latitude": 20.0129, "longitude": 41.4677},
+        {"name": "منطقة الاستراحة", "latitude": 20.0145, "longitude": 41.4689},
+        {"name": "نقطة المشاهدة", "latitude": 20.0156, "longitude": 41.4695}
+      ],
+      "facilities": ["parking", "restrooms", "picnic_areas", "trail_markers", "benches"],
+      "bestSeason": "year_round",
+      "crowdLevel": "medium",
+      "isPremium": false,
+      "tags": ["family_friendly", "easy", "nature", "forest"]
+    },
+    {
+      "id": "3",
+      "name": "مسار وادي الخيطان",
+      "nameEn": "Wadi Al-Khaytan Trail",
+      "difficulty": "medium",
+      "distanceKm": 5.7,
+      "durationMinutes": 120,
+      "elevationGain": 250,
+      "rating": 4.6,
+      "reviewsCount": 156,
+      "description": "مسار متوسط الصعوبة عبر وادي الخيطان مع مناظر خلابة وأشجار عرعر كثيفة.",
+      "descriptionEn": "A moderate trail through Wadi Al-Khaytan with stunning views and dense juniper trees.",
+      "images": [
+        "https://example.com/trail_khaytan1.jpg"
+      ],
+      "startLocation": {
+        "latitude": 19.9845,
+        "longitude": 41.4523,
+        "name": "مدخل الوادي",
+        "nameEn": "Wadi Entrance"
+      },
+      "safetyNotes": [
+        "مستوى لياقة بدنية متوسط مطلوب",
+        "تجنب المسار بعد هطول الأمطار",
+        "إحضار عصا المشي"
+      ],
+      "safetyNotesEn": [
+        "Moderate fitness level required",
+        "Avoid after rainfall",
+        "Bring hiking poles"
+      ],
+      "waypoints": [
+        {"name": "بداية المسار", "latitude": 19.9845, "longitude": 41.4523},
+        {"name": "الشلال الصغير", "latitude": 19.9867, "longitude": 41.4534},
+        {"name": "نهاية الوادي", "latitude": 19.9889, "longitude": 41.4545}
+      ],
+      "facilities": ["parking", "trail_markers"],
+      "bestSeason": "spring_winter",
+      "crowdLevel": "low",
+      "isPremium": true,
+      "tags": ["moderate", "wadi", "nature", "premium"]
+    },
+    {
+      "id": "4",
+      "name": "مسار قرية ذي عين التراثي",
+      "nameEn": "Thee Ain Heritage Trail",
+      "difficulty": "easy",
+      "distanceKm": 2.1,
+      "durationMinutes": 45,
+      "elevationGain": 120,
+      "rating": 4.8,
+      "reviewsCount": 298,
+      "description": "مسار قصير يربط بين معالم قرية ذي عين الأثرية مع إطلالات رائعة.",
+      "descriptionEn": "A short trail connecting the landmarks of Thee Ain heritage village with great views.",
+      "images": [
+        "https://example.com/trail_theeain1.jpg",
+        "https://example.com/trail_theeain2.jpg"
+      ],
+      "startLocation": {
+        "latitude": 19.9227,
+        "longitude": 41.4442,
+        "name": "موقف القرية",
+        "nameEn": "Village Parking"
+      },
+      "safetyNotes": [
+        "مسار سهل مناسب للجميع",
+        "انتبه للدرجات الحجرية",
+        "احترم المواقع الأثرية"
+      ],
+      "safetyNotesEn": [
+        "Easy trail suitable for everyone",
+        "Watch for stone steps",
+        "Respect heritage sites"
+      ],
+      "waypoints": [
+        {"name": "موقف السيارات", "latitude": 19.9227, "longitude": 41.4442},
+        {"name": "القرية القديمة", "latitude": 19.9235, "longitude": 41.4448},
+        {"name": "نقطة المشاهدة", "latitude": 19.9243, "longitude": 41.4455}
+      ],
+      "facilities": ["parking", "guide_services", "restrooms", "cafe"],
+      "bestSeason": "year_round",
+      "crowdLevel": "high",
+      "isPremium": false,
+      "tags": ["easy", "heritage", "culture", "family_friendly"]
+    }
+  ]
+}
